@@ -1,0 +1,55 @@
+{
+  "fighterId": "luchang",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-iron-drop",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 18,
+    "far": 52,
+    "bottom": 17,
+    "top": 47
+  },
+  "frames": [
+    {
+      "spriteId": "luchang/attack-heavy-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luchang/attack-heavy-02",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luchang/attack-heavy-03",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luchang/attack-heavy-04",
+      "durationMs": 115,
+      "phase": "active"
+    },
+    {
+      "spriteId": "luchang/attack-heavy-05",
+      "durationMs": 120,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "luchang/attack-heavy-06",
+      "durationMs": 130,
+      "phase": "recovery"
+    }
+  ]
+}

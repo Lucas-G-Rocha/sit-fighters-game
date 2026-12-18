@@ -1,0 +1,185 @@
+{
+  "id": "special-chin-preview",
+  "fighterId": "queixanca",
+  "status": "visual-preview",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "loop": false,
+  "frameSize": {
+    "width": 224,
+    "height": 176
+  },
+  "origin": {
+    "x": 88,
+    "y": 160
+  },
+  "canvas": {
+    "width": 384,
+    "height": 210,
+    "floorY": 172
+  },
+  "shots": [
+    {
+      "name": "Guarda inicial",
+      "durationMs": 410,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-01",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [140, 140]
+        },
+        {
+          "sprite": "arthur-kane/idle-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [244, 244],
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "name": "A cabeça começa a crescer",
+      "durationMs": 270,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-02",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [140, 137]
+        },
+        {
+          "sprite": "arthur-kane/idle-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [244, 244],
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "name": "Queixo duplo armado",
+      "durationMs": 230,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-03",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [137, 131]
+        },
+        {
+          "sprite": "arthur-kane/idle-02",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [244, 244],
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "name": "Impacto com o queixo",
+      "durationMs": 140,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-04",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [165, 169]
+        },
+        {
+          "sprite": "arthur-kane/hit-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [244, 251],
+          "mirror": true
+        }
+      ],
+      "contactPreview": true
+    },
+    {
+      "name": "Recuo depois do impacto",
+      "durationMs": 170,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-05",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [169, 163]
+        },
+        {
+          "sprite": "arthur-kane/hit-02",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [251, 255],
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "name": "A cabeça encolhe",
+      "durationMs": 200,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-06",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [163, 156]
+        },
+        {
+          "sprite": "arthur-kane/hit-03",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [255, 255],
+          "mirror": true
+        }
+      ]
+    },
+    {
+      "name": "Volta à guarda",
+      "durationMs": 620,
+      "layers": [
+        {
+          "sprite": "queixanca/attack-special-07",
+          "origin": {
+            "x": 88,
+            "y": 160
+          },
+          "x": [156, 156]
+        },
+        {
+          "sprite": "arthur-kane/idle-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [255, 255],
+          "mirror": true
+        }
+      ]
+    }
+  ]
+}

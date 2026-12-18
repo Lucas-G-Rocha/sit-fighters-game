@@ -1,0 +1,51 @@
+{
+  "fighterId": "arnon-kusanagi",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "basic-gavel-strike",
+  "loop": false,
+  "next": "idle",
+  "damage": 12,
+  "hitbox": {
+    "near": 18,
+    "far": 49,
+    "bottom": 52,
+    "top": 74
+  },
+  "frames": [
+    {
+      "spriteId": "arnon-kusanagi/attack-01",
+      "durationMs": 55,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-02",
+      "durationMs": 70,
+      "phase": "startup",
+      "advance": 6
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-03",
+      "durationMs": 82,
+      "phase": "active"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-04",
+      "durationMs": 84,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-05",
+      "durationMs": 95,
+      "phase": "recovery"
+    }
+  ]
+}

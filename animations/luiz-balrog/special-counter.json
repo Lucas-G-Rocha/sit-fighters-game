@@ -1,0 +1,60 @@
+{
+  "fighterId": "luiz-balrog",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "special-counter",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "hitbox": {
+    "near": 17,
+    "far": 49,
+    "bottom": 61,
+    "top": 77
+  },
+  "frames": [
+    {
+      "spriteId": "luiz-balrog/attack-special-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-special-02",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-special-03",
+      "durationMs": 70,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-special-04",
+      "durationMs": 85,
+      "phase": "active"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-special-05",
+      "durationMs": 80,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-special-06",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-special-07",
+      "durationMs": 95,
+      "phase": "recovery"
+    }
+  ]
+}

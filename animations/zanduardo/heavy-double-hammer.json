@@ -1,0 +1,55 @@
+{
+  "fighterId": "zanduardo",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-double-hammer",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 19,
+    "far": 55,
+    "bottom": 37,
+    "top": 72
+  },
+  "frames": [
+    {
+      "spriteId": "zanduardo/attack-heavy-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-heavy-02",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-heavy-03",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-heavy-04",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "zanduardo/attack-heavy-05",
+      "durationMs": 115,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "zanduardo/attack-heavy-06",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

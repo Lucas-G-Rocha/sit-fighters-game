@@ -1,0 +1,85 @@
+{
+  "fighterId": "kaio",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "special-pulso-carmesim",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "projectile": {
+    "loop": true,
+    "frames": [
+      {
+        "spriteId": "kaio/fireball-01",
+        "durationMs": 48
+      },
+      {
+        "spriteId": "kaio/fireball-02",
+        "durationMs": 48
+      },
+      {
+        "spriteId": "kaio/fireball-03",
+        "durationMs": 48
+      },
+      {
+        "spriteId": "kaio/fireball-04",
+        "durationMs": 48
+      }
+    ],
+    "frameSize": {
+      "width": 64,
+      "height": 32
+    },
+    "offsetX": 42,
+    "height": 58,
+    "halfWidth": 16,
+    "halfHeight": 8,
+    "speed": 0.72,
+    "lifetimeMs": 520
+  },
+  "frames": [
+    {
+      "spriteId": "kaio/attack-special-01",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "kaio/attack-special-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "kaio/attack-special-03",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "kaio/attack-special-04",
+      "durationMs": 104,
+      "phase": "active"
+    },
+    {
+      "spriteId": "kaio/attack-special-05",
+      "durationMs": 80,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "kaio/attack-special-06",
+      "durationMs": 85,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "kaio/attack-special-07",
+      "durationMs": 85,
+      "phase": "recovery"
+    }
+  ]
+}

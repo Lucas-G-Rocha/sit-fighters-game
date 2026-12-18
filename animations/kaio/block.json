@@ -1,0 +1,41 @@
+{
+  "fighterId": "kaio",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/block-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "kaio/block-02",
+          "durationMs": 105
+        }
+      ]
+    },
+    "crouching": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/block-crouch-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "kaio/block-crouch-02",
+          "durationMs": 105
+        }
+      ]
+    }
+  }
+}

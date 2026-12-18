@@ -1,0 +1,62 @@
+{
+  "fighterId": "lucas-sagat",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "special-estados-knee",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "hitbox": {
+    "near": 18,
+    "far": 47,
+    "bottom": 75,
+    "top": 101
+  },
+  "frames": [
+    {
+      "spriteId": "lucas-sagat/attack-special-01",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-special-02",
+      "durationMs": 105,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-special-03",
+      "durationMs": 85,
+      "phase": "startup",
+      "advance": 28
+    },
+    {
+      "spriteId": "lucas-sagat/attack-special-04",
+      "durationMs": 105,
+      "phase": "active",
+      "advance": 14
+    },
+    {
+      "spriteId": "lucas-sagat/attack-special-05",
+      "durationMs": 85,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-special-06",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-special-07",
+      "durationMs": 105,
+      "phase": "recovery"
+    }
+  ]
+}

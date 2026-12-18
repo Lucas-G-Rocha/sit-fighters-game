@@ -1,0 +1,56 @@
+{
+  "fighterId": "lucas-sagat",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "heavy-rising-knee",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 14,
+    "far": 35,
+    "bottom": 66,
+    "top": 85
+  },
+  "frames": [
+    {
+      "spriteId": "lucas-sagat/attack-heavy-01",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-heavy-02",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-heavy-03",
+      "durationMs": 70,
+      "phase": "startup",
+      "advance": 16
+    },
+    {
+      "spriteId": "lucas-sagat/attack-heavy-04",
+      "durationMs": 90,
+      "phase": "active"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-heavy-05",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "lucas-sagat/attack-heavy-06",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ]
+}

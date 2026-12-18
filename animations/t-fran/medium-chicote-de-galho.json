@@ -1,0 +1,55 @@
+{
+  "fighterId": "t-fran",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-chicote-de-galho",
+  "damage": 16,
+  "hitbox": {
+    "near": 20,
+    "far": 79,
+    "bottom": 51,
+    "top": 79
+  },
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "t-fran/attack-medium-01",
+      "durationMs": 79,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-medium-02",
+      "durationMs": 100,
+      "phase": "startup",
+      "advance": 9
+    },
+    {
+      "spriteId": "t-fran/attack-medium-03",
+      "durationMs": 85,
+      "phase": "active",
+      "effect": {
+        "spriteId": "t-fran/combat-fx-02",
+        "fromX": 60,
+        "toX": 65
+      }
+    },
+    {
+      "spriteId": "t-fran/attack-medium-04",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "t-fran/attack-medium-05",
+      "durationMs": 95,
+      "phase": "recovery"
+    }
+  ]
+}

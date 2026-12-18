@@ -1,0 +1,95 @@
+{
+  "fighterId": "mr-baba",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-faz-o-l",
+  "loop": false,
+  "damage": 28,
+  "projectile": {
+    "frameSize": {
+      "width": 40,
+      "height": 36
+    },
+    "offsetX": 34,
+    "height": 72,
+    "halfWidth": 15,
+    "halfHeight": 13,
+    "speed": 0.68,
+    "lifetimeMs": 440,
+    "loop": true,
+    "launchSound": "/audio/mr-baba/faz-o-l.wav",
+    "frames": [
+      {
+        "spriteId": "mr-baba/star-01",
+        "durationMs": 65
+      },
+      {
+        "spriteId": "mr-baba/star-02",
+        "durationMs": 65
+      },
+      {
+        "spriteId": "mr-baba/star-03",
+        "durationMs": 65
+      },
+      {
+        "spriteId": "mr-baba/star-04",
+        "durationMs": 65
+      }
+    ],
+    "mirrorForLeft": false
+  },
+  "frames": [
+    {
+      "spriteId": "mr-baba/attack-special-01",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-02",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-03",
+      "durationMs": 135,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-04",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-05",
+      "durationMs": 90,
+      "phase": "active",
+      "caption": "FAZ O L!"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-06",
+      "durationMs": 80,
+      "phase": "recovery",
+      "caption": "FAZ O L!"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-07",
+      "durationMs": 95,
+      "phase": "recovery",
+      "caption": "FAZ O L!"
+    },
+    {
+      "spriteId": "mr-baba/attack-special-08",
+      "durationMs": 105,
+      "phase": "recovery",
+      "caption": "FAZ O L!"
+    }
+  ]
+}

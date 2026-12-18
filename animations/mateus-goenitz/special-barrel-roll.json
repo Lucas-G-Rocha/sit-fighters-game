@@ -1,0 +1,111 @@
+{
+  "fighterId": "mateus-goenitz",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-barrel-roll",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "projectile": {
+    "frameSize": {
+      "width": 48,
+      "height": 48
+    },
+    "offsetX": 36,
+    "height": 19,
+    "halfWidth": 18,
+    "halfHeight": 19,
+    "roll": true,
+    "speed": 0.48,
+    "lifetimeMs": 630,
+    "loop": false,
+    "frames": [
+      {
+        "spriteId": "mateus-goenitz/barrel-01",
+        "durationMs": 630
+      }
+    ],
+    "impact": {
+      "loop": false,
+      "frameSize": {
+        "width": 144,
+        "height": 112
+      },
+      "origin": {
+        "x": 56,
+        "y": 96
+      },
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/beer-burst-01",
+          "durationMs": 45
+        },
+        {
+          "spriteId": "mateus-goenitz/beer-burst-02",
+          "durationMs": 55
+        },
+        {
+          "spriteId": "mateus-goenitz/beer-burst-03",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "mateus-goenitz/beer-burst-04",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "mateus-goenitz/beer-burst-05",
+          "durationMs": 60
+        },
+        {
+          "spriteId": "mateus-goenitz/beer-burst-06",
+          "durationMs": 55
+        }
+      ]
+    }
+  },
+  "frames": [
+    {
+      "spriteId": "mateus-goenitz/attack-special-01",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-special-02",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-special-03",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-special-04",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-special-05",
+      "durationMs": 105,
+      "phase": "active"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-special-06",
+      "durationMs": 125,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-special-07",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

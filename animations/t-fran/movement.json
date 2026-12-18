@@ -1,0 +1,108 @@
+{
+  "fighterId": "t-fran",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "t-fran/idle-04",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "t-fran/idle-02",
+          "durationMs": 130
+        },
+        {
+          "spriteId": "t-fran/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "t-fran/idle-02",
+          "durationMs": 130
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "t-fran/walk-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "t-fran/walk-02",
+          "durationMs": 85
+        },
+        {
+          "spriteId": "t-fran/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "t-fran/walk-04",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "t-fran/walk-05",
+          "durationMs": 85
+        },
+        {
+          "spriteId": "t-fran/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "t-fran/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "t-fran/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "t-fran/jump-03",
+          "durationMs": 120
+        }
+      ]
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "t-fran/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "t-fran/hit-02",
+          "durationMs": 135
+        }
+      ]
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "t-fran/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "t-fran/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

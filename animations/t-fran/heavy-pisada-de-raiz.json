@@ -1,0 +1,60 @@
+{
+  "fighterId": "t-fran",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-pisada-de-raiz",
+  "damage": 20,
+  "hitbox": {
+    "near": 15,
+    "far": 65,
+    "bottom": 5,
+    "top": 48
+  },
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "t-fran/attack-heavy-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-heavy-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-heavy-03",
+      "durationMs": 100,
+      "phase": "startup",
+      "advance": 14
+    },
+    {
+      "spriteId": "t-fran/attack-heavy-04",
+      "durationMs": 100,
+      "phase": "active",
+      "effect": {
+        "spriteId": "t-fran/combat-fx-03",
+        "fromX": 51,
+        "toX": 56
+      }
+    },
+    {
+      "spriteId": "t-fran/attack-heavy-05",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "t-fran/attack-heavy-06",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ]
+}

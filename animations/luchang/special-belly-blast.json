@@ -1,0 +1,64 @@
+{
+  "fighterId": "luchang",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 92,
+    "y": 124
+  },
+  "id": "special-belly-blast",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "arenaBlast": "luchang/mushroom-cloud",
+  "frames": [
+    {
+      "spriteId": "luchang/belly-blast-01",
+      "durationMs": 110,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luchang/belly-blast-02",
+      "durationMs": 100,
+      "phase": "startup",
+      "advance": 14
+    },
+    {
+      "spriteId": "luchang/belly-blast-03",
+      "durationMs": 115,
+      "phase": "startup",
+      "advance": 24
+    },
+    {
+      "spriteId": "luchang/belly-blast-04",
+      "durationMs": 90,
+      "phase": "startup",
+      "advance": 18
+    },
+    {
+      "spriteId": "luchang/belly-blast-05",
+      "durationMs": 110,
+      "phase": "active"
+    },
+    {
+      "spriteId": "luchang/belly-blast-06",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "luchang/belly-blast-07",
+      "durationMs": 150,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "luchang/belly-blast-08",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ],
+  "finishOnKnockout": true
+}

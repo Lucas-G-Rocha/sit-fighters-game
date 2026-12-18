@@ -1,0 +1,133 @@
+{
+  "fighterId": "rugal",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "rugal/idle-01",
+          "durationMs": 175
+        },
+        {
+          "spriteId": "rugal/idle-02",
+          "durationMs": 130
+        },
+        {
+          "spriteId": "rugal/idle-03",
+          "durationMs": 145
+        },
+        {
+          "spriteId": "rugal/idle-04",
+          "durationMs": 130
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "rugal/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "rugal/walk-02",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "rugal/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "rugal/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "rugal/walk-05",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "rugal/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "rugal/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "rugal/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "rugal/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "rugal/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "rugal/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "rugal/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "rugal/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "rugal/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "rugal/ko-01",
+          "durationMs": 315
+        },
+        {
+          "spriteId": "rugal/ko-02",
+          "durationMs": 110
+        }
+      ]
+    }
+  }
+}

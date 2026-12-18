@@ -1,0 +1,124 @@
+{
+  "fighterId": "mestre-nobre",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-raio-nobre",
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "mestre-nobre/attack-special-01",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mestre-nobre/attack-special-02",
+      "durationMs": 95,
+      "phase": "startup",
+      "effect": {
+        "spriteId": "mestre-nobre/fx-01",
+        "fromX": 0,
+        "toX": 0
+      }
+    },
+    {
+      "spriteId": "mestre-nobre/attack-special-03",
+      "durationMs": 100,
+      "phase": "startup",
+      "effect": {
+        "spriteId": "mestre-nobre/fx-01",
+        "fromX": 0,
+        "toX": 0
+      }
+    },
+    {
+      "spriteId": "mestre-nobre/attack-special-04",
+      "durationMs": 95,
+      "phase": "startup",
+      "effect": {
+        "spriteId": "mestre-nobre/fx-02",
+        "fromX": 0,
+        "toX": 0
+      }
+    },
+    {
+      "spriteId": "mestre-nobre/attack-special-05",
+      "durationMs": 105,
+      "phase": "active",
+      "effect": {
+        "spriteId": "mestre-nobre/fx-05",
+        "fromX": 0,
+        "toX": 0
+      }
+    },
+    {
+      "spriteId": "mestre-nobre/attack-special-06",
+      "durationMs": 1495,
+      "phase": "recovery",
+      "effect": {
+        "spriteId": "mestre-nobre/fx-03",
+        "fromX": 0,
+        "toX": 0
+      },
+      "holdWhileProjectile": true
+    },
+    {
+      "spriteId": "mestre-nobre/attack-special-07",
+      "durationMs": 125,
+      "phase": "recovery",
+      "effect": {
+        "spriteId": "mestre-nobre/fx-04",
+        "fromX": 0,
+        "toX": 0
+      }
+    }
+  ],
+  "damage": 28,
+  "projectile": {
+    "frameSize": {
+      "width": 192,
+      "height": 144
+    },
+    "offsetX": 46,
+    "height": 82,
+    "halfWidth": 17,
+    "halfHeight": 11,
+    "speed": 0.85,
+    "lifetimeMs": 1600,
+    "loop": true,
+    "frames": [
+      {
+        "spriteId": "mestre-nobre/fx-05",
+        "durationMs": 100
+      }
+    ],
+    "words": ["nobre"],
+    "beamColor": "gold",
+    "lingerAfterContact": true,
+    "travelAfterContact": true,
+    "impact": {
+      "frameSize": {
+        "width": 52,
+        "height": 44
+      },
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/fx-06",
+          "durationMs": 130
+        }
+      ],
+      "loop": false,
+      "origin": {
+        "x": 26,
+        "y": 22
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "fighterId": "arnon-kusanagi",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-gavel-slam",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 16,
+    "far": 53,
+    "bottom": 23,
+    "top": 44
+  },
+  "frames": [
+    {
+      "spriteId": "arnon-kusanagi/attack-heavy-01",
+      "durationMs": 78,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-heavy-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-heavy-03",
+      "durationMs": 90,
+      "phase": "startup",
+      "advance": 7
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-heavy-04",
+      "durationMs": 104,
+      "phase": "active"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-heavy-05",
+      "durationMs": 110,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-heavy-06",
+      "durationMs": 120,
+      "phase": "recovery"
+    }
+  ]
+}

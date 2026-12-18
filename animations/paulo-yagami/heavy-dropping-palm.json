@@ -1,0 +1,56 @@
+{
+  "fighterId": "paulo-yagami",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-dropping-palm",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 16,
+    "far": 44,
+    "bottom": 42,
+    "top": 60
+  },
+  "frames": [
+    {
+      "spriteId": "paulo-yagami/attack-heavy-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "paulo-yagami/attack-heavy-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "paulo-yagami/attack-heavy-03",
+      "durationMs": 83,
+      "phase": "startup",
+      "advance": 8
+    },
+    {
+      "spriteId": "paulo-yagami/attack-heavy-04",
+      "durationMs": 110,
+      "phase": "active"
+    },
+    {
+      "spriteId": "paulo-yagami/attack-heavy-05",
+      "durationMs": 110,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "paulo-yagami/attack-heavy-06",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

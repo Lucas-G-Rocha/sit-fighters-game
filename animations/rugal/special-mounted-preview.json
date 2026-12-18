@@ -1,0 +1,361 @@
+{
+  "id": "special-mounted-preview",
+  "fighterId": "rugal",
+  "status": "visual-preview",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "loop": false,
+  "canvas": {
+    "width": 640,
+    "height": 204,
+    "floorY": 171
+  },
+  "shots": [
+    {
+      "name": "Guarda",
+      "durationMs": 340,
+      "layers": [
+        {
+          "sprite": "rugal/idle-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [
+            150,
+            150
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chamado",
+      "durationMs": 420,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/01-chamado",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            150,
+            150
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cavalo entra",
+      "durationMs": 600,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/03-cavalo",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            -64,
+            111
+          ]
+        },
+        {
+          "sprite": "rugal/mounted-charge/02-espera",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            150,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RuGal põe o pé no estribo",
+      "durationMs": 220,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/04-estribo",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            145,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RuGal sobe",
+      "durationMs": 260,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/05-montando",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            145,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RuGal se firma na sela",
+      "durationMs": 190,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/06-montado",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            145,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arranque",
+      "durationMs": 130,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/07-arranque",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            145,
+            172
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 1",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/08-galope-a",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            172,
+            205
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 2",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/09-galope-b",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            205,
+            245
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 3",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/10-galope-c",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            245,
+            285
+          ]
+        }
+      ],
+      "contactPreview": true
+    },
+    {
+      "name": "Galope 4",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/11-galope-d",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            285,
+            327
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 1",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/08-galope-a",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            327,
+            369
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 2",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/09-galope-b",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            369,
+            410
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 3",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/10-galope-c",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            410,
+            448
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Galope 4",
+      "durationMs": 90,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/11-galope-d",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            448,
+            476
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Freada",
+      "durationMs": 300,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/12-freada",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            476,
+            485
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desmonta",
+      "durationMs": 290,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/13-desmontando",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            485,
+            485
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cavalo sai",
+      "durationMs": 460,
+      "layers": [
+        {
+          "sprite": "rugal/mounted-charge/03-cavalo",
+          "origin": {
+            "x": 108,
+            "y": 144
+          },
+          "x": [
+            502,
+            698
+          ]
+        },
+        {
+          "sprite": "rugal/idle-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [
+            479,
+            479
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Volta à guarda",
+      "durationMs": 470,
+      "layers": [
+        {
+          "sprite": "rugal/idle-01",
+          "origin": {
+            "x": 64,
+            "y": 112
+          },
+          "x": [
+            479,
+            479
+          ]
+        }
+      ]
+    }
+  ]
+}

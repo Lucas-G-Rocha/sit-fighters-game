@@ -1,0 +1,50 @@
+{
+  "fighterId": "luchang",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-iron-swing",
+  "loop": false,
+  "next": "idle",
+  "damage": 16,
+  "hitbox": {
+    "near": 19,
+    "far": 56,
+    "bottom": 43,
+    "top": 67
+  },
+  "frames": [
+    {
+      "spriteId": "luchang/attack-medium-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luchang/attack-medium-02",
+      "durationMs": 105,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luchang/attack-medium-03",
+      "durationMs": 100,
+      "phase": "active"
+    },
+    {
+      "spriteId": "luchang/attack-medium-04",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "luchang/attack-medium-05",
+      "durationMs": 120,
+      "phase": "recovery"
+    }
+  ]
+}

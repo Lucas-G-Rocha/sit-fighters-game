@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mr. Baba · Faz o L</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font:
+        1rem system-ui,
+        sans-serif;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #131019;
+      color: #ffecd1;
+    }
+    main {
+      width: min(44rem, 92vw);
+    }
+    h1 {
+      font-size: 1.5rem;
+    }
+    canvas {
+      width: 100%;
+      height: auto;
+      border: 1px solid #6d4752;
+      display: block;
+      image-rendering: pixelated;
+    }
+    button {
+      margin-top: 1rem;
+      padding: 0.65rem 1rem;
+      background: #971f35;
+      color: white;
+      border: 1px solid #d86a6f;
+      font: inherit;
+      cursor: pointer;
+    }
+  </style>
+  <main>
+    <h1>Mr. Baba · Faz o L</h1>
+    <canvas width="420" height="164" aria-label="Prévia do especial do Mr. Baba"></canvas>
+    <button type="button" disabled>Reproduzir com voz</button>
+    <p role="status" aria-live="polite"></p>
+  </main>
+  <script type="module">
+    const canvas = document.querySelector("canvas");
+    const button = document.querySelector("button");
+    const status = document.querySelector("[role=status]");
+    const ctx = canvas.getContext("2d");
+    const idle = "mr-baba/idle-01";
+    const baseX = 95;
+    const floor = 140;
+    const duration = (frames) => frames.reduce((total, frame) => total + frame.durationMs, 0);
+
+    function frameAt(frames, elapsed) {
+      for (const frame of frames) {
+        if (elapsed < frame.durationMs) return frame;
+        elapsed -= frame.durationMs;
+      }
+      return frames.at(-1);
+    }
+
+    try {
+      const response = await fetch("/animations/mr-baba/special-faz-o-l.json");
+      if (!response.ok) throw Error("Animação indisponível");
+      const attack = await response.json();
+      const projectile = attack.projectile;
+      const release = duration(
+        attack.frames.slice(
+          0,
+          attack.frames.findIndex((frame) => frame.phase === "active"),
+        ),
+      );
+      const end = Math.max(duration(attack.frames), release + projectile.lifetimeMs);
+      const images = new Map();
+      for (const sprite of [
+        idle,
+        ...attack.frames.map((f) => f.spriteId),
+        ...projectile.frames.map((f) => f.spriteId),
+      ]) {
+        const img = new Image();
+        img.src = `/sprites/${sprite}.png`;
+        images.set(sprite, img);
+      }
+      await Promise.all([...images.values()].map((image) => image.decode()));
+      const voice = new Audio(projectile.launchSound);
+      voice.preload = "auto";
+
+      function draw(elapsed) {
+        ctx.fillStyle = "#2a1d2d";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#594450";
+        ctx.fillRect(0, floor, canvas.width, 2);
+        const fighter =
+          elapsed < duration(attack.frames) ? frameAt(attack.frames, elapsed).spriteId : idle;
+        ctx.drawImage(images.get(fighter), baseX - attack.origin.x, floor - attack.origin.y);
+        const flight = elapsed - release;
+        if (flight >= 0 && flight < projectile.lifetimeMs) {
+          const star = frameAt(projectile.frames, flight % duration(projectile.frames));
+          const x = baseX + projectile.offsetX + flight * projectile.speed;
+          ctx.drawImage(
+            images.get(star.spriteId),
+            x - projectile.frameSize.width / 2,
+            floor - projectile.height - projectile.frameSize.height / 2,
+          );
+        }
+      }
+
+      let animation;
+      button.disabled = false;
+      draw(end);
+      button.addEventListener("click", () => {
+        cancelAnimationFrame(animation);
+        voice.pause();
+        voice.currentTime = 0;
+        status.textContent = "";
+        const start = performance.now();
+        let played = false;
+        function tick(now) {
+          const elapsed = now - start;
+          if (!played && elapsed >= release) {
+            played = true;
+            status.textContent = "Faz o L!";
+            void voice.play().catch(() => {
+              status.textContent = "Faz o L! · Áudio indisponível no navegador.";
+            });
+          }
+          draw(elapsed);
+          if (elapsed < end) animation = requestAnimationFrame(tick);
+        }
+        animation = requestAnimationFrame(tick);
+      });
+    } catch {
+      status.textContent = "Não foi possível carregar a prévia.";
+    }
+  </script>
+</html>

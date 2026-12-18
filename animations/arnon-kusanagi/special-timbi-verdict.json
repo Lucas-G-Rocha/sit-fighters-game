@@ -1,0 +1,121 @@
+{
+  "fighterId": "arnon-kusanagi",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-timbi-verdict",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "projectile": {
+    "frameSize": {
+      "width": 64,
+      "height": 128
+    },
+    "offsetX": 50,
+    "height": 69,
+    "halfWidth": 13,
+    "halfHeight": 7,
+    "speed": 0.72,
+    "lifetimeMs": 320,
+    "loop": true,
+    "frames": [
+      {
+        "spriteId": "arnon-kusanagi/verdict-tall-wave-01",
+        "durationMs": 45
+      },
+      {
+        "spriteId": "arnon-kusanagi/verdict-tall-wave-02",
+        "durationMs": 45
+      },
+      {
+        "spriteId": "arnon-kusanagi/verdict-tall-wave-03",
+        "durationMs": 45
+      },
+      {
+        "spriteId": "arnon-kusanagi/verdict-tall-wave-04",
+        "durationMs": 45
+      }
+    ],
+    "impact": {
+      "frameSize": {
+        "width": 48,
+        "height": 40
+      },
+      "origin": {
+        "x": 24,
+        "y": 20
+      },
+      "hitLabel": "CONDENADO",
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/verdict-spark-01",
+          "durationMs": 65
+        },
+        {
+          "spriteId": "arnon-kusanagi/verdict-spark-02",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "arnon-kusanagi/verdict-spark-03",
+          "durationMs": 240
+        }
+      ]
+    }
+  },
+  "frames": [
+    {
+      "spriteId": "arnon-kusanagi/attack-special-01",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-special-02",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-special-03",
+      "durationMs": 120,
+      "phase": "startup",
+      "effect": {
+        "spriteId": "arnon-kusanagi/verdict-block-glow",
+        "fromX": 0,
+        "toX": 0
+      }
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-special-04",
+      "durationMs": 110,
+      "phase": "active",
+      "effect": {
+        "spriteId": "arnon-kusanagi/verdict-hammer-flash",
+        "fromX": 0,
+        "toX": 0
+      }
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-special-05",
+      "durationMs": 80,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-special-06",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arnon-kusanagi/attack-special-07",
+      "durationMs": 105,
+      "phase": "recovery"
+    }
+  ]
+}

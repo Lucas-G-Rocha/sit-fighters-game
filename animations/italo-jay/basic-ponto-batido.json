@@ -1,0 +1,50 @@
+{
+  "fighterId": "italo-jay",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "basic-ponto-batido",
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "italo-jay/attack-basic-01",
+      "durationMs": 60,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-basic-02",
+      "durationMs": 70,
+      "phase": "startup",
+      "advance": 4
+    },
+    {
+      "spriteId": "italo-jay/attack-basic-03",
+      "durationMs": 75,
+      "phase": "active"
+    },
+    {
+      "spriteId": "italo-jay/attack-basic-04",
+      "durationMs": 80,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "italo-jay/attack-basic-05",
+      "durationMs": 80,
+      "phase": "recovery"
+    }
+  ],
+  "damage": 12,
+  "hitbox": {
+    "near": 12,
+    "far": 52,
+    "bottom": 50,
+    "top": 81
+  }
+}

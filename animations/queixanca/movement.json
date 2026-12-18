@@ -1,0 +1,133 @@
+{
+  "fighterId": "queixanca",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 160,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "queixanca/idle-01",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "queixanca/idle-02",
+          "durationMs": 120
+        },
+        {
+          "spriteId": "queixanca/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "queixanca/idle-04",
+          "durationMs": 120
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "queixanca/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "queixanca/walk-02",
+          "durationMs": 92
+        },
+        {
+          "spriteId": "queixanca/walk-03",
+          "durationMs": 104
+        },
+        {
+          "spriteId": "queixanca/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "queixanca/walk-05",
+          "durationMs": 92
+        },
+        {
+          "spriteId": "queixanca/walk-06",
+          "durationMs": 104
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "queixanca/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "queixanca/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "queixanca/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "queixanca/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "queixanca/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

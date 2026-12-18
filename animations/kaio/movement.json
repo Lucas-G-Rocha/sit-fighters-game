@@ -1,0 +1,133 @@
+{
+  "fighterId": "kaio",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "kaio/idle-01",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "kaio/idle-02",
+          "durationMs": 120
+        },
+        {
+          "spriteId": "kaio/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "kaio/idle-04",
+          "durationMs": 120
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "kaio/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "kaio/walk-02",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "kaio/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "kaio/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "kaio/walk-05",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "kaio/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "kaio/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "kaio/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "kaio/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "kaio/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kaio/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "kaio/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

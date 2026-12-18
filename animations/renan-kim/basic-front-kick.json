@@ -1,0 +1,51 @@
+{
+  "fighterId": "renan-kim",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "basic-front-kick",
+  "loop": false,
+  "next": "idle",
+  "damage": 12,
+  "hitbox": {
+    "near": 19,
+    "far": 44,
+    "bottom": 50,
+    "top": 64
+  },
+  "frames": [
+    {
+      "spriteId": "renan-kim/attack-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/attack-02",
+      "durationMs": 90,
+      "phase": "startup",
+      "advance": 12
+    },
+    {
+      "spriteId": "renan-kim/attack-03",
+      "durationMs": 70,
+      "phase": "active"
+    },
+    {
+      "spriteId": "renan-kim/attack-04",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "renan-kim/attack-05",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ]
+}

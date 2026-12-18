@@ -1,0 +1,43 @@
+{
+  "fighterId": "queixanca",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 160,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/block-01",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "queixanca/block-02",
+          "durationMs": 110
+        }
+      ],
+      "next": "idle"
+    },
+    "crouching": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "queixanca/block-crouch-01",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "queixanca/block-crouch-02",
+          "durationMs": 110
+        }
+      ],
+      "next": "crouch"
+    }
+  }
+}

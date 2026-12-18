@@ -1,0 +1,51 @@
+{
+  "fighterId": "queixanca",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "medium-backhand",
+  "loop": false,
+  "next": "idle",
+  "damage": 16,
+  "hitbox": {
+    "near": 22,
+    "far": 53,
+    "bottom": 43,
+    "top": 60
+  },
+  "frames": [
+    {
+      "spriteId": "queixanca/attack-medium-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "queixanca/attack-medium-02",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "queixanca/attack-medium-03",
+      "durationMs": 90,
+      "phase": "active",
+      "advance": 8
+    },
+    {
+      "spriteId": "queixanca/attack-medium-04",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "queixanca/attack-medium-05",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ]
+}

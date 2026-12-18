@@ -1,0 +1,55 @@
+{
+  "fighterId": "renan-kim",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "heavy-heel-kick",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 18,
+    "far": 50,
+    "bottom": 34,
+    "top": 53
+  },
+  "frames": [
+    {
+      "spriteId": "renan-kim/attack-heavy-01",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/attack-heavy-02",
+      "durationMs": 115,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/attack-heavy-03",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/attack-heavy-04",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "renan-kim/attack-heavy-05",
+      "durationMs": 130,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "renan-kim/attack-heavy-06",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

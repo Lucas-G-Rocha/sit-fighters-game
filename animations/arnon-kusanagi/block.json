@@ -1,0 +1,41 @@
+{
+  "fighterId": "arnon-kusanagi",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/block-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "arnon-kusanagi/block-02",
+          "durationMs": 105
+        }
+      ]
+    },
+    "crouching": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/block-crouch-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "arnon-kusanagi/block-crouch-02",
+          "durationMs": 105
+        }
+      ]
+    }
+  }
+}

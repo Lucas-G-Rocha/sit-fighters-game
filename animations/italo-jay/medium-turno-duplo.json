@@ -1,0 +1,50 @@
+{
+  "fighterId": "italo-jay",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-turno-duplo",
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "italo-jay/attack-medium-01",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-medium-02",
+      "durationMs": 95,
+      "phase": "startup",
+      "advance": 9
+    },
+    {
+      "spriteId": "italo-jay/attack-medium-03",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "italo-jay/attack-medium-04",
+      "durationMs": 100,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "italo-jay/attack-medium-05",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ],
+  "damage": 16,
+  "hitbox": {
+    "near": 13,
+    "far": 63,
+    "bottom": 45,
+    "top": 83
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "fighterId": "rugal",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "heavy-forearm",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 13,
+    "far": 45,
+    "bottom": 51,
+    "top": 65
+  },
+  "frames": [
+    {
+      "spriteId": "rugal/attack-heavy-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/attack-heavy-02",
+      "durationMs": 115,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/attack-heavy-03",
+      "durationMs": 80,
+      "phase": "startup",
+      "advance": 10
+    },
+    {
+      "spriteId": "rugal/attack-heavy-04",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "rugal/attack-heavy-05",
+      "durationMs": 120,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "rugal/attack-heavy-06",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ]
+}

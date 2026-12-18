@@ -1,0 +1,50 @@
+{
+  "fighterId": "mr-baba",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-bracer-backfist",
+  "damage": 16,
+  "hitbox": {
+    "near": 18,
+    "far": 55,
+    "bottom": 54,
+    "top": 77
+  },
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "mr-baba/attack-medium-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-medium-02",
+      "durationMs": 95,
+      "phase": "startup",
+      "advance": 12
+    },
+    {
+      "spriteId": "mr-baba/attack-medium-03",
+      "durationMs": 85,
+      "phase": "active"
+    },
+    {
+      "spriteId": "mr-baba/attack-medium-04",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "mr-baba/attack-medium-05",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ]
+}

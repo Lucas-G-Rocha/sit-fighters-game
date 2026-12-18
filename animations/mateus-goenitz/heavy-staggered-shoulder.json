@@ -1,0 +1,57 @@
+{
+  "fighterId": "mateus-goenitz",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-staggered-shoulder",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 15,
+    "far": 43,
+    "bottom": 51,
+    "top": 78
+  },
+  "frames": [
+    {
+      "spriteId": "mateus-goenitz/attack-heavy-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-heavy-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-heavy-03",
+      "durationMs": 65,
+      "phase": "startup",
+      "advance": 18
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-heavy-04",
+      "durationMs": 100,
+      "phase": "active",
+      "advance": 12
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-heavy-05",
+      "durationMs": 110,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-heavy-06",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ]
+}

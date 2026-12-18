@@ -1,0 +1,55 @@
+{
+  "fighterId": "italo-jay",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-servico-pesado",
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "italo-jay/attack-heavy-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-heavy-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-heavy-03",
+      "durationMs": 90,
+      "phase": "startup",
+      "advance": 10
+    },
+    {
+      "spriteId": "italo-jay/attack-heavy-04",
+      "durationMs": 110,
+      "phase": "active"
+    },
+    {
+      "spriteId": "italo-jay/attack-heavy-05",
+      "durationMs": 120,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "italo-jay/attack-heavy-06",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ],
+  "damage": 20,
+  "hitbox": {
+    "near": 12,
+    "far": 61,
+    "bottom": 37,
+    "top": 97
+  }
+}

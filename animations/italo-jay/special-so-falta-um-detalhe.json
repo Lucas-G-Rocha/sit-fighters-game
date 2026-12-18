@@ -1,0 +1,120 @@
+{
+  "fighterId": "italo-jay",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-so-falta-um-detalhe",
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "italo-jay/attack-special-01",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-02",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-03",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-04",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-05",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-06",
+      "durationMs": 100,
+      "phase": "active"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-07",
+      "durationMs": 100,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "italo-jay/attack-special-08",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ],
+  "damage": 28,
+  "projectile": {
+    "frameSize": {
+      "width": 64,
+      "height": 56
+    },
+    "offsetX": 40,
+    "height": 21,
+    "halfWidth": 18,
+    "halfHeight": 21,
+    "speed": 0.52,
+    "lifetimeMs": 1300,
+    "mirrorForLeft": true,
+    "loop": true,
+    "frames": [
+      {
+        "spriteId": "italo-jay/device-01",
+        "durationMs": 75
+      },
+      {
+        "spriteId": "italo-jay/device-02",
+        "durationMs": 75
+      },
+      {
+        "spriteId": "italo-jay/device-03",
+        "durationMs": 75
+      },
+      {
+        "spriteId": "italo-jay/device-04",
+        "durationMs": 75
+      },
+      {
+        "spriteId": "italo-jay/device-05",
+        "durationMs": 75
+      },
+      {
+        "spriteId": "italo-jay/device-06",
+        "durationMs": 75
+      }
+    ],
+    "impact": {
+      "frameSize": {
+        "width": 64,
+        "height": 56
+      },
+      "origin": {
+        "x": 32,
+        "y": 49
+      },
+      "hitLabel": "SERVI\u00c7O CONCLU\u00cdDO",
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "italo-jay/fx-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "italo-jay/fx-02",
+          "durationMs": 280
+        }
+      ]
+    }
+  }
+}

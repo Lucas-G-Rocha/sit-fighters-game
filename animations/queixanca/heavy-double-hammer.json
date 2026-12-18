@@ -1,0 +1,55 @@
+{
+  "fighterId": "queixanca",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "heavy-double-hammer",
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 24,
+    "far": 50,
+    "bottom": 10,
+    "top": 34
+  },
+  "frames": [
+    {
+      "spriteId": "queixanca/attack-heavy-01",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "queixanca/attack-heavy-02",
+      "durationMs": 105,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "queixanca/attack-heavy-03",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "queixanca/attack-heavy-04",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "queixanca/attack-heavy-05",
+      "durationMs": 125,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "queixanca/attack-heavy-06",
+      "durationMs": 100,
+      "phase": "recovery"
+    }
+  ]
+}

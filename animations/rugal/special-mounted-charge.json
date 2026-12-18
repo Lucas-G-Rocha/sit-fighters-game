@@ -1,0 +1,129 @@
+{
+  "id": "special-mounted-charge",
+  "fighterId": "rugal",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 256,
+    "height": 160
+  },
+  "origin": {
+    "x": 108,
+    "y": 144
+  },
+  "loop": false,
+  "damage": 28,
+  "hitbox": {
+    "near": 20,
+    "far": 69,
+    "bottom": 8,
+    "top": 68
+  },
+  "frames": [
+    {
+      "spriteId": "rugal/mounted-charge/01-chamado",
+      "durationMs": 260,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/mounted-charge/02-espera",
+      "durationMs": 440,
+      "phase": "startup",
+      "effect": {
+        "spriteId": "rugal/mounted-charge/03-cavalo",
+        "fromX": -168,
+        "toX": -12
+      }
+    },
+    {
+      "spriteId": "rugal/mounted-charge/04-estribo",
+      "durationMs": 160,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/mounted-charge/05-montando",
+      "durationMs": 210,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/mounted-charge/06-montado",
+      "durationMs": 125,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/mounted-charge/07-arranque",
+      "durationMs": 100,
+      "phase": "startup",
+      "advance": 14
+    },
+    {
+      "spriteId": "rugal/mounted-charge/08-galope-a",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/09-galope-b",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/10-galope-c",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/11-galope-d",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/08-galope-a",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/09-galope-b",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/10-galope-c",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/11-galope-d",
+      "durationMs": 85,
+      "phase": "active",
+      "advance": 45
+    },
+    {
+      "spriteId": "rugal/mounted-charge/12-freada",
+      "durationMs": 220,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "rugal/mounted-charge/13-desmontando",
+      "durationMs": 210,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "rugal/mounted-charge/02-espera",
+      "durationMs": 310,
+      "phase": "recovery",
+      "effect": {
+        "spriteId": "rugal/mounted-charge/03-cavalo",
+        "fromX": 3,
+        "toX": 172
+      }
+    }
+  ],
+  "passThrough": true
+}

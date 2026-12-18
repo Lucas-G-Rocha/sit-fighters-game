@@ -1,0 +1,55 @@
+{
+  "fighterId": "t-fran",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "basic-palma-de-broto",
+  "damage": 12,
+  "hitbox": {
+    "near": 15,
+    "far": 47,
+    "bottom": 54,
+    "top": 78
+  },
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "t-fran/attack-basic-01",
+      "durationMs": 60,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-basic-02",
+      "durationMs": 70,
+      "phase": "startup",
+      "advance": 8
+    },
+    {
+      "spriteId": "t-fran/attack-basic-03",
+      "durationMs": 75,
+      "phase": "active",
+      "effect": {
+        "spriteId": "t-fran/combat-fx-01",
+        "fromX": 53,
+        "toX": 58
+      }
+    },
+    {
+      "spriteId": "t-fran/attack-basic-04",
+      "durationMs": 80,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "t-fran/attack-basic-05",
+      "durationMs": 80,
+      "phase": "recovery"
+    }
+  ]
+}

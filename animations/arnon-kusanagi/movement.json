@@ -1,0 +1,133 @@
+{
+  "fighterId": "arnon-kusanagi",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/idle-01",
+          "durationMs": 210
+        },
+        {
+          "spriteId": "arnon-kusanagi/idle-02",
+          "durationMs": 170
+        },
+        {
+          "spriteId": "arnon-kusanagi/idle-03",
+          "durationMs": 205
+        },
+        {
+          "spriteId": "arnon-kusanagi/idle-04",
+          "durationMs": 175
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/walk-01",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "arnon-kusanagi/walk-02",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "arnon-kusanagi/walk-03",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "arnon-kusanagi/walk-04",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "arnon-kusanagi/walk-05",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "arnon-kusanagi/walk-06",
+          "durationMs": 80
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "arnon-kusanagi/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "arnon-kusanagi/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "arnon-kusanagi/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "arnon-kusanagi/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arnon-kusanagi/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "arnon-kusanagi/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "fighterId": "kelvin-honda",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/idle-01",
+          "durationMs": 210
+        },
+        {
+          "spriteId": "kelvin-honda/idle-02",
+          "durationMs": 170
+        },
+        {
+          "spriteId": "kelvin-honda/idle-03",
+          "durationMs": 205
+        },
+        {
+          "spriteId": "kelvin-honda/idle-04",
+          "durationMs": 175
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/walk-01",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "kelvin-honda/walk-02",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "kelvin-honda/walk-03",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "kelvin-honda/walk-04",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "kelvin-honda/walk-05",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "kelvin-honda/walk-06",
+          "durationMs": 80
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "kelvin-honda/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "kelvin-honda/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "kelvin-honda/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "kelvin-honda/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "kelvin-honda/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "kelvin-honda/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

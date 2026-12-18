@@ -1,0 +1,108 @@
+{
+  "fighterId": "mestre-nobre",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/idle-01-combate",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "mestre-nobre/idle-02",
+          "durationMs": 130
+        },
+        {
+          "spriteId": "mestre-nobre/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "mestre-nobre/idle-04",
+          "durationMs": 130
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/walk-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "mestre-nobre/walk-02",
+          "durationMs": 85
+        },
+        {
+          "spriteId": "mestre-nobre/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "mestre-nobre/walk-04",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "mestre-nobre/walk-05",
+          "durationMs": 85
+        },
+        {
+          "spriteId": "mestre-nobre/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "mestre-nobre/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "mestre-nobre/jump-03",
+          "durationMs": 120
+        }
+      ]
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "mestre-nobre/hit-02",
+          "durationMs": 135
+        }
+      ]
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "mestre-nobre/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

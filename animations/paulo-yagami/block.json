@@ -1,0 +1,41 @@
+{
+  "fighterId": "paulo-yagami",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "paulo-yagami/block-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "paulo-yagami/block-02",
+          "durationMs": 105
+        }
+      ]
+    },
+    "crouching": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "paulo-yagami/block-crouch-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "paulo-yagami/block-crouch-02",
+          "durationMs": 105
+        }
+      ]
+    }
+  }
+}

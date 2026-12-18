@@ -1,0 +1,87 @@
+{
+  "fighterId": "t-fran",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-levante-da-mata",
+  "damage": 28,
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "t-fran/attack-special-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-special-02",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-special-03",
+      "durationMs": 140,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-special-04",
+      "durationMs": 160,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "t-fran/attack-special-05",
+      "durationMs": 100,
+      "phase": "active"
+    },
+    {
+      "spriteId": "t-fran/attack-special-06",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "t-fran/attack-special-07",
+      "durationMs": 105,
+      "phase": "recovery"
+    }
+  ],
+  "projectile": {
+    "frameSize": {
+      "width": 192,
+      "height": 144
+    },
+    "offsetX": 0,
+    "height": 52,
+    "halfWidth": 18,
+    "halfHeight": 52,
+    "speed": 0,
+    "lifetimeMs": 600,
+    "releaseAtMs": 155,
+    "groundWarningMs": 300,
+    "mirrorForLeft": false,
+    "loop": false,
+    "frames": [
+      {
+        "spriteId": "t-fran/tree-01",
+        "durationMs": 300
+      },
+      {
+        "spriteId": "t-fran/tree-02",
+        "durationMs": 75
+      },
+      {
+        "spriteId": "t-fran/tree-03",
+        "durationMs": 105
+      },
+      {
+        "spriteId": "t-fran/tree-04",
+        "durationMs": 120
+      }
+    ]
+  }
+}

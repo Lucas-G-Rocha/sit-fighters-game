@@ -1,0 +1,31 @@
+{
+  "fighterId": "arthur-kane",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        { "spriteId": "arthur-kane/block-01", "durationMs": 70 },
+        { "spriteId": "arthur-kane/block-02", "durationMs": 110 }
+      ],
+      "next": "idle"
+    },
+    "crouching": {
+      "loop": false,
+      "frames": [
+        { "spriteId": "arthur-kane/block-crouch-01", "durationMs": 70 },
+        { "spriteId": "arthur-kane/block-crouch-02", "durationMs": 110 }
+      ],
+      "next": "crouch"
+    }
+  }
+}

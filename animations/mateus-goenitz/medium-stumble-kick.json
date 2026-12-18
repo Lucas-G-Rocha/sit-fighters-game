@@ -1,0 +1,50 @@
+{
+  "fighterId": "mateus-goenitz",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-stumble-kick",
+  "loop": false,
+  "next": "idle",
+  "damage": 16,
+  "hitbox": {
+    "near": 22,
+    "far": 56,
+    "bottom": 42,
+    "top": 65
+  },
+  "frames": [
+    {
+      "spriteId": "mateus-goenitz/attack-medium-01",
+      "durationMs": 70,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-medium-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-medium-03",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-medium-04",
+      "durationMs": 100,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "mateus-goenitz/attack-medium-05",
+      "durationMs": 100,
+      "phase": "recovery"
+    }
+  ]
+}

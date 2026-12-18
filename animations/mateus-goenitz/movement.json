@@ -1,0 +1,173 @@
+{
+  "fighterId": "mateus-goenitz",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-01",
+          "durationMs": 130
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-02",
+          "durationMs": 105
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-03",
+          "durationMs": 110
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-04",
+          "durationMs": 125
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-05",
+          "durationMs": 115
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-06",
+          "durationMs": 110
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-07",
+          "durationMs": 125
+        },
+        {
+          "spriteId": "mateus-goenitz/idle-fluid-08",
+          "durationMs": 110
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-01",
+          "durationMs": 62
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-02",
+          "durationMs": 60
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-03",
+          "durationMs": 60
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-04",
+          "durationMs": 62
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-05",
+          "durationMs": 68
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-06",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-07",
+          "durationMs": 64
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-08",
+          "durationMs": 62
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-09",
+          "durationMs": 64
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-10",
+          "durationMs": 60
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-11",
+          "durationMs": 60
+        },
+        {
+          "spriteId": "mateus-goenitz/walk-fluid-12",
+          "durationMs": 68
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "mateus-goenitz/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "mateus-goenitz/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "mateus-goenitz/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "mateus-goenitz/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mateus-goenitz/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "mateus-goenitz/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

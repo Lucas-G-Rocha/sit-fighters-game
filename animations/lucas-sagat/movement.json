@@ -1,0 +1,133 @@
+{
+  "fighterId": "lucas-sagat",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/idle-01",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "lucas-sagat/idle-02",
+          "durationMs": 120
+        },
+        {
+          "spriteId": "lucas-sagat/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "lucas-sagat/idle-04",
+          "durationMs": 120
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "lucas-sagat/walk-02",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "lucas-sagat/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "lucas-sagat/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "lucas-sagat/walk-05",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "lucas-sagat/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "lucas-sagat/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "lucas-sagat/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "lucas-sagat/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "lucas-sagat/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "lucas-sagat/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "lucas-sagat/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

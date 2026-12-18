@@ -1,0 +1,90 @@
+{
+  "fighterId": "renan-kim",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "special-cash-kick-compact",
+  "loop": false,
+  "next": "idle",
+  "damage": 22,
+  "hitbox": {
+    "near": 19,
+    "far": 59,
+    "bottom": 40,
+    "top": 69
+  },
+  "frames": [
+    {
+      "spriteId": "renan-kim/cash-kick-01",
+      "durationMs": 105,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-03",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-04",
+      "durationMs": 100,
+      "phase": "startup",
+      "advance": 58
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-05",
+      "durationMs": 115,
+      "phase": "active",
+      "advance": 52
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-06",
+      "durationMs": 85,
+      "phase": "recovery",
+      "advance": 15
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-07",
+      "durationMs": 120,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "renan-kim/cash-kick-08",
+      "durationMs": 100,
+      "phase": "recovery"
+    }
+  ],
+  "finishOnKnockout": true,
+  "projectile": {
+    "releaseAtMs": 105,
+    "damage": 6,
+    "frameSize": {
+      "width": 20,
+      "height": 12
+    },
+    "offsetX": 24,
+    "height": 57,
+    "halfWidth": 9,
+    "halfHeight": 5,
+    "speed": 0.72,
+    "lifetimeMs": 390,
+    "loop": false,
+    "frames": [
+      {
+        "spriteId": "renan-kim/cash-kick-small-banknotes",
+        "durationMs": 390
+      }
+    ]
+  }
+}

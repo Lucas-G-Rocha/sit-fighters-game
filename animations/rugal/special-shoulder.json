@@ -1,0 +1,60 @@
+{
+  "fighterId": "rugal",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "special-shoulder",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "hitbox": {
+    "near": 13,
+    "far": 33,
+    "bottom": 57,
+    "top": 75
+  },
+  "frames": [
+    {
+      "spriteId": "rugal/attack-special-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/attack-special-02",
+      "durationMs": 110,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/attack-special-03",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "rugal/attack-special-04",
+      "durationMs": 105,
+      "phase": "active"
+    },
+    {
+      "spriteId": "rugal/attack-special-05",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "rugal/attack-special-06",
+      "durationMs": 125,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "rugal/attack-special-07",
+      "durationMs": 105,
+      "phase": "recovery"
+    }
+  ]
+}

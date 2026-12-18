@@ -1,0 +1,62 @@
+{
+  "fighterId": "zanduardo",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-estados-clothesline",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "hitbox": {
+    "near": 19,
+    "far": 58,
+    "bottom": 56,
+    "top": 74
+  },
+  "frames": [
+    {
+      "spriteId": "zanduardo/attack-special-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-special-02",
+      "durationMs": 85,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-special-03",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-special-04",
+      "durationMs": 75,
+      "phase": "startup",
+      "advance": 8
+    },
+    {
+      "spriteId": "zanduardo/attack-special-05",
+      "durationMs": 95,
+      "phase": "active",
+      "advance": 16
+    },
+    {
+      "spriteId": "zanduardo/attack-special-06",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "zanduardo/attack-special-07",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

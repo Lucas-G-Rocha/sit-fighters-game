@@ -1,0 +1,28 @@
+{
+  "fighterId": "mestre-nobre",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "mestre-nobre/block-01",
+          "durationMs": 75
+        },
+        {
+          "spriteId": "mestre-nobre/block-02",
+          "durationMs": 105
+        }
+      ]
+    }
+  }
+}

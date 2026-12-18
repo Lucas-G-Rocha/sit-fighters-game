@@ -1,0 +1,52 @@
+{
+  "fighterId": "zanduardo",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-shoulder",
+  "loop": false,
+  "next": "idle",
+  "damage": 16,
+  "hitbox": {
+    "near": 12,
+    "far": 41,
+    "bottom": 50,
+    "top": 74
+  },
+  "frames": [
+    {
+      "spriteId": "zanduardo/attack-medium-01",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "zanduardo/attack-medium-02",
+      "durationMs": 105,
+      "phase": "startup",
+      "advance": 8
+    },
+    {
+      "spriteId": "zanduardo/attack-medium-03",
+      "durationMs": 95,
+      "phase": "active",
+      "advance": 22
+    },
+    {
+      "spriteId": "zanduardo/attack-medium-04",
+      "durationMs": 90,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "zanduardo/attack-medium-05",
+      "durationMs": 105,
+      "phase": "recovery"
+    }
+  ]
+}

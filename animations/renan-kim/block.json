@@ -1,0 +1,43 @@
+{
+  "fighterId": "renan-kim",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "standing": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/block-01",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "renan-kim/block-02",
+          "durationMs": 110
+        }
+      ],
+      "next": "idle"
+    },
+    "crouching": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/block-crouch-01",
+          "durationMs": 70
+        },
+        {
+          "spriteId": "renan-kim/block-crouch-02",
+          "durationMs": 110
+        }
+      ],
+      "next": "crouch"
+    }
+  }
+}

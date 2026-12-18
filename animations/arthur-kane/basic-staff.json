@@ -1,0 +1,50 @@
+{
+  "id": "basic-staff",
+  "fighterId": "arthur-kane",
+  "damage": 12,
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "loop": false,
+  "next": "idle",
+  "hitbox": {
+    "near": 25,
+    "far": 91,
+    "bottom": 55,
+    "top": 70
+  },
+  "frames": [
+    {
+      "spriteId": "arthur-kane/attack-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-02",
+      "durationMs": 110,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-03",
+      "durationMs": 80,
+      "phase": "active"
+    },
+    {
+      "spriteId": "arthur-kane/attack-04",
+      "durationMs": 110,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arthur-kane/attack-05",
+      "durationMs": 100,
+      "phase": "recovery"
+    }
+  ]
+}

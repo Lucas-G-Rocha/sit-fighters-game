@@ -1,0 +1,122 @@
+{
+  "fighterId": "arthur-kane",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "arthur-kane/idle-01",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "arthur-kane/idle-02",
+          "durationMs": 120
+        },
+        {
+          "spriteId": "arthur-kane/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "arthur-kane/idle-04",
+          "durationMs": 120
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "arthur-kane/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "arthur-kane/walk-02",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "arthur-kane/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "arthur-kane/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "arthur-kane/walk-05",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "arthur-kane/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arthur-kane/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "arthur-kane/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "arthur-kane/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arthur-kane/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "arthur-kane/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        { "spriteId": "arthur-kane/hit-01", "durationMs": 75 },
+        { "spriteId": "arthur-kane/hit-03", "durationMs": 95 },
+        { "spriteId": "arthur-kane/hit-02", "durationMs": 70 }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        { "spriteId": "arthur-kane/ko-01", "durationMs": 320 },
+        { "spriteId": "arthur-kane/ko-02", "durationMs": 100 }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "arthur-kane/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    }
+  }
+}

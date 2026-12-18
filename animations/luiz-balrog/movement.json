@@ -1,0 +1,133 @@
+{
+  "fighterId": "luiz-balrog",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/idle-01",
+          "durationMs": 175
+        },
+        {
+          "spriteId": "luiz-balrog/idle-02",
+          "durationMs": 130
+        },
+        {
+          "spriteId": "luiz-balrog/idle-03",
+          "durationMs": 145
+        },
+        {
+          "spriteId": "luiz-balrog/idle-04",
+          "durationMs": 130
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "luiz-balrog/walk-02",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "luiz-balrog/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "luiz-balrog/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "luiz-balrog/walk-05",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "luiz-balrog/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "luiz-balrog/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "luiz-balrog/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "luiz-balrog/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "luiz-balrog/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "luiz-balrog/ko-01",
+          "durationMs": 315
+        },
+        {
+          "spriteId": "luiz-balrog/ko-02",
+          "durationMs": 110
+        }
+      ]
+    }
+  }
+}

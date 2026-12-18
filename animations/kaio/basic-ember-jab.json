@@ -1,0 +1,51 @@
+{
+  "fighterId": "kaio",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "basic-ember-jab",
+  "loop": false,
+  "next": "idle",
+  "damage": 12,
+  "hitbox": {
+    "near": 16,
+    "far": 43,
+    "bottom": 56,
+    "top": 74
+  },
+  "frames": [
+    {
+      "spriteId": "kaio/attack-01",
+      "durationMs": 55,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "kaio/attack-02",
+      "durationMs": 65,
+      "phase": "startup",
+      "advance": 13
+    },
+    {
+      "spriteId": "kaio/attack-03",
+      "durationMs": 75,
+      "phase": "active"
+    },
+    {
+      "spriteId": "kaio/attack-04",
+      "durationMs": 85,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "kaio/attack-05",
+      "durationMs": 80,
+      "phase": "recovery"
+    }
+  ]
+}

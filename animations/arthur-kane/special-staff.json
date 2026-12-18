@@ -1,0 +1,60 @@
+{
+  "id": "special-staff",
+  "fighterId": "arthur-kane",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "hitbox": {
+    "near": 22,
+    "far": 105,
+    "bottom": 39,
+    "top": 77
+  },
+  "frames": [
+    {
+      "spriteId": "arthur-kane/attack-special-01",
+      "durationMs": 90,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-special-02",
+      "durationMs": 125,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-special-03",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-special-04",
+      "durationMs": 100,
+      "phase": "active"
+    },
+    {
+      "spriteId": "arthur-kane/attack-special-05",
+      "durationMs": 90,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arthur-kane/attack-special-06",
+      "durationMs": 125,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arthur-kane/attack-special-07",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ]
+}

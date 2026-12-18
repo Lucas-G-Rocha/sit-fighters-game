@@ -1,0 +1,104 @@
+{
+  "fighterId": "italo-jay",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "italo-jay/idle-02",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "italo-jay/idle-03",
+          "durationMs": 190
+        },
+        {
+          "spriteId": "italo-jay/idle-04",
+          "durationMs": 170
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "italo-jay/walk-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "italo-jay/walk-02",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "italo-jay/walk-03",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "italo-jay/walk-04",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "italo-jay/walk-05",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "italo-jay/walk-06",
+          "durationMs": 90
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "italo-jay/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "italo-jay/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "italo-jay/jump-03",
+          "durationMs": 120
+        }
+      ]
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "italo-jay/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "italo-jay/hit-02",
+          "durationMs": 135
+        }
+      ]
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "italo-jay/ko-01",
+          "durationMs": 280
+        },
+        {
+          "spriteId": "italo-jay/ko-02",
+          "durationMs": 140
+        }
+      ]
+    }
+  }
+}

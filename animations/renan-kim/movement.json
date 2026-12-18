@@ -1,0 +1,133 @@
+{
+  "fighterId": "renan-kim",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 128,
+    "height": 128
+  },
+  "origin": {
+    "x": 64,
+    "y": 112
+  },
+  "animations": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "renan-kim/idle-01",
+          "durationMs": 180
+        },
+        {
+          "spriteId": "renan-kim/idle-02",
+          "durationMs": 120
+        },
+        {
+          "spriteId": "renan-kim/idle-03",
+          "durationMs": 160
+        },
+        {
+          "spriteId": "renan-kim/idle-04",
+          "durationMs": 120
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "spriteId": "renan-kim/walk-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "renan-kim/walk-02",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "renan-kim/walk-03",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "renan-kim/walk-04",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "renan-kim/walk-05",
+          "durationMs": 80
+        },
+        {
+          "spriteId": "renan-kim/walk-06",
+          "durationMs": 100
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/jump-01",
+          "durationMs": 100
+        },
+        {
+          "spriteId": "renan-kim/jump-02",
+          "durationMs": 360
+        },
+        {
+          "spriteId": "renan-kim/jump-03",
+          "durationMs": 120
+        }
+      ],
+      "next": "idle"
+    },
+    "crouch": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/crouch-01",
+          "durationMs": 90
+        },
+        {
+          "spriteId": "renan-kim/crouch-02",
+          "durationMs": 90
+        }
+      ]
+    },
+    "stand": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/crouch-01",
+          "durationMs": 90
+        }
+      ],
+      "next": "idle"
+    },
+    "hit": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/hit-01",
+          "durationMs": 95
+        },
+        {
+          "spriteId": "renan-kim/hit-02",
+          "durationMs": 135
+        }
+      ],
+      "next": "idle"
+    },
+    "ko": {
+      "loop": false,
+      "frames": [
+        {
+          "spriteId": "renan-kim/ko-01",
+          "durationMs": 320
+        },
+        {
+          "spriteId": "renan-kim/ko-02",
+          "durationMs": 100
+        }
+      ]
+    }
+  }
+}

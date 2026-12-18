@@ -1,0 +1,52 @@
+{
+  "fighterId": "kelvin-honda",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "medium-double-palm",
+  "loop": false,
+  "next": "idle",
+  "damage": 16,
+  "hitbox": {
+    "near": 15,
+    "far": 53,
+    "bottom": 48,
+    "top": 72
+  },
+  "frames": [
+    {
+      "spriteId": "kelvin-honda/attack-medium-01",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "kelvin-honda/attack-medium-02",
+      "durationMs": 110,
+      "phase": "startup",
+      "advance": 7
+    },
+    {
+      "spriteId": "kelvin-honda/attack-medium-03",
+      "durationMs": 95,
+      "phase": "active",
+      "advance": 13
+    },
+    {
+      "spriteId": "kelvin-honda/attack-medium-04",
+      "durationMs": 95,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "kelvin-honda/attack-medium-05",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ]
+}

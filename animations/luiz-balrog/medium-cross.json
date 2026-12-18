@@ -1,0 +1,51 @@
+{
+  "fighterId": "luiz-balrog",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 128
+  },
+  "origin": {
+    "x": 80,
+    "y": 112
+  },
+  "id": "medium-cross",
+  "loop": false,
+  "next": "idle",
+  "damage": 16,
+  "hitbox": {
+    "near": 17,
+    "far": 46,
+    "bottom": 62,
+    "top": 75
+  },
+  "frames": [
+    {
+      "spriteId": "luiz-balrog/attack-medium-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-medium-02",
+      "durationMs": 85,
+      "phase": "startup",
+      "advance": 9
+    },
+    {
+      "spriteId": "luiz-balrog/attack-medium-03",
+      "durationMs": 85,
+      "phase": "active"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-medium-04",
+      "durationMs": 100,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "luiz-balrog/attack-medium-05",
+      "durationMs": 90,
+      "phase": "recovery"
+    }
+  ]
+}

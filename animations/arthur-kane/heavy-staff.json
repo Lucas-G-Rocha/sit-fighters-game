@@ -1,0 +1,55 @@
+{
+  "id": "heavy-staff",
+  "fighterId": "arthur-kane",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 128
+  },
+  "loop": false,
+  "next": "idle",
+  "damage": 20,
+  "hitbox": {
+    "near": 17,
+    "far": 64,
+    "bottom": 5,
+    "top": 36
+  },
+  "frames": [
+    {
+      "spriteId": "arthur-kane/attack-heavy-01",
+      "durationMs": 105,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-heavy-02",
+      "durationMs": 135,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-heavy-03",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "arthur-kane/attack-heavy-04",
+      "durationMs": 95,
+      "phase": "active"
+    },
+    {
+      "spriteId": "arthur-kane/attack-heavy-05",
+      "durationMs": 130,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "arthur-kane/attack-heavy-06",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

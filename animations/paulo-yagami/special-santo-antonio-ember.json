@@ -1,0 +1,99 @@
+{
+  "fighterId": "paulo-yagami",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "special-santo-antonio-ember",
+  "loop": false,
+  "next": "idle",
+  "damage": 28,
+  "projectile": {
+    "frameSize": {
+      "width": 56,
+      "height": 40
+    },
+    "offsetX": 35,
+    "height": 68,
+    "halfWidth": 18,
+    "halfHeight": 10,
+    "speed": 0.39,
+    "lifetimeMs": 1600,
+    "loop": true,
+    "frames": [
+      {
+        "spriteId": "paulo-yagami/low-flame-01",
+        "durationMs": 55
+      },
+      {
+        "spriteId": "paulo-yagami/low-flame-02",
+        "durationMs": 55
+      },
+      {
+        "spriteId": "paulo-yagami/low-flame-03",
+        "durationMs": 55
+      },
+      {
+        "spriteId": "paulo-yagami/low-flame-04",
+        "durationMs": 55
+      }
+    ],
+    "words": [
+      "Nigga",
+      "Gay",
+      "Baba",
+      "Gordo",
+      "Macaco"
+    ],
+    "lingerAfterContact": true
+  },
+  "frames": [
+    {
+      "spriteId": "paulo-yagami/word-beam-01",
+      "durationMs": 80,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-02",
+      "durationMs": 95,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-03",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-04",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-05",
+      "durationMs": 105,
+      "phase": "active"
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-06",
+      "durationMs": 1495,
+      "phase": "recovery",
+      "holdWhileProjectile": true
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-07",
+      "durationMs": 100,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "paulo-yagami/word-beam-08",
+      "durationMs": 115,
+      "phase": "recovery"
+    }
+  ]
+}

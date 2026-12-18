@@ -1,0 +1,56 @@
+{
+  "fighterId": "mr-baba",
+  "facing": "right",
+  "mirrorForLeft": true,
+  "frameSize": {
+    "width": 192,
+    "height": 144
+  },
+  "origin": {
+    "x": 80,
+    "y": 124
+  },
+  "id": "heavy-armored-stomp",
+  "damage": 20,
+  "hitbox": {
+    "near": 14,
+    "far": 48,
+    "bottom": 8,
+    "top": 41
+  },
+  "loop": false,
+  "frames": [
+    {
+      "spriteId": "mr-baba/attack-heavy-01",
+      "durationMs": 75,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-heavy-02",
+      "durationMs": 100,
+      "phase": "startup"
+    },
+    {
+      "spriteId": "mr-baba/attack-heavy-03",
+      "durationMs": 95,
+      "phase": "startup",
+      "advance": 14
+    },
+    {
+      "spriteId": "mr-baba/attack-heavy-04",
+      "durationMs": 100,
+      "phase": "active",
+      "advance": 6
+    },
+    {
+      "spriteId": "mr-baba/attack-heavy-05",
+      "durationMs": 105,
+      "phase": "recovery"
+    },
+    {
+      "spriteId": "mr-baba/attack-heavy-06",
+      "durationMs": 110,
+      "phase": "recovery"
+    }
+  ]
+}
